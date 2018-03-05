@@ -1,0 +1,3 @@
+The included makefile will handle almost everything. Use the `make` command to compile the src directory. An executable will pop up in the build directory. Using `make run` will automatically execute the program after compilation.
+
+All .cpp, .c and .asm (nasm) files contained in the src directory or any of it's subdirectories will be compiled together. Every .h file in a directory called **include**  (in any of the src subdirectories) will be included. This means that they can be included using the <> notation.
