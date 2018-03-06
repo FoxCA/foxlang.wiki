@@ -16,12 +16,13 @@ class Integer : public BaseObject{
 		virtual std::string __type__();
 		virtual BaseObject * __copy__();
 
-};```
+};
+```
 
 the Integer can be used by `#include <Integer.h>`. here is an example of it in use:
 ```cpp
-	BaseObject * a = new Integer(3);
-	BaseObject * b = new Integer(2);
-	BaseObject * c = a->__sub__(b); 
-        //result: c = 1
+BaseObject * a = new Integer(3);
+BaseObject * b = new Integer(2);
+BaseObject * c = a->__sub__(b); 
+//result: c = 1
 ```
