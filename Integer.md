@@ -1,7 +1,8 @@
 Integer is a class which inherits from BasicObject.
 
 as of now it looks like this:
-`class Integer : public BaseObject{
+```cpp
+class Integer : public BaseObject{
 	public:
 		int val = 0;
 		Integer(int val = 0);
@@ -15,12 +16,12 @@ as of now it looks like this:
 		virtual std::string __type__();
 		virtual BaseObject * __copy__();
 
-};`
+};```
 
 the Integer can be used by `#include <Integer.h>`. here is an example of it in use:
-`
+```cpp
 	BaseObject * a = new Integer(3);
 	BaseObject * b = new Integer(2);
 	BaseObject * c = a->__sub__(b); 
         //result: c = 1
-`
+```
