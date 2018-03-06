@@ -1,0 +1,1 @@
+BasicObject is a class which does not serve any purpose except to be inherited from. Every class inheriting from BasicObject can be stored in containers of foxlang (using pointers). All virtual methods of this class are Pure meaning they have to be implemented in subclasses for them to work.
